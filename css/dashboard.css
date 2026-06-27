@@ -1,0 +1,187 @@
+
+.dashboard-main {
+    padding: 40px 0;
+    background-color: var(--light-gray);
+}
+
+.dashboard-layout {
+    display: flex;
+    gap: 30px;
+}
+
+.sidebar {
+    flex: 0 0 250px; /* Fixed width sidebar */
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 10px;
+}
+
+.sidebar ul li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    border-radius: var(--border-radius);
+    color: var(--dark-color);
+    font-weight: 500;
+    transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.sidebar ul li a i {
+    font-size: 1.2rem;
+}
+
+.content {
+    flex-grow: 1;
+}
+
+.content-card {
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.content-card h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: var(--dark-color);
+}
+
+.bookings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.booking-card {
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: var(--border-radius);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.booking-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.booking-card .card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.booking-card .airline-logo {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.booking-card h3 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.booking-card p {
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.booking-card strong {
+    color: var(--dark-color);
+}
+
+.booking-card .status-badge {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+}
+
+.booking-card .btn-sm {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    margin-top: 15px;
+}
+.admin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+.admin-form .form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-form label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.admin-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+}
+
+.admin-form button {
+    align-self: flex-start;
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--border-radius);
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.admin-form button:hover {
+    background-color: #005bb5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        flex: none;
+        width: 100%;
+    }
+
+    .sidebar ul {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .sidebar ul li {
+        margin-bottom: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .bookings-grid {
+        grid-template-columns: 1fr;
+    }
+}
+

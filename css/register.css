@@ -1,0 +1,58 @@
+
+.register-container {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0078D7, #6dd5ed);
+}
+
+.register-container .glassmorphism-form {
+    max-width: 450px;
+    padding: 30px;
+}
+
+.register-container h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    margin-top: -10px;
+    margin-bottom: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary-color);
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    font-weight: 400;
+    font-size: 0.95rem;
+}
+
+.checkbox-group a {
+    font-weight: 500;
+}
+
+}
+
+/* Adjustments for smaller screens */
+@media (max-width: 480px) {
+    .register-container .glassmorphism-form {
+        padding: 25px;
+    }
+
+    .register-container h2 {
+        font-size: 1.8rem;
+    }
+}
+
